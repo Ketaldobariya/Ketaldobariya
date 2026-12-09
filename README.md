@@ -68,15 +68,6 @@ I enjoy building web applications, learning backend development, and turning ide
 
 [View Project](https://ketaldobariya.netlify.app/)
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ketaldobariya&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ketaldobariya&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
 
 ---
 
