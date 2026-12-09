@@ -99,15 +99,21 @@
 
 ## 📊 GitHub Statistics
 
+
+## 📊 GitHub Statistics
+
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ketaldobariya&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Ketaldobariya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ketaldobariya&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ketaldobariya&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
 
 <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ketaldobariya&theme=tokyonight&hide_border=true" />
 
 </div>
+
 
 ---
 
