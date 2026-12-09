@@ -96,17 +96,13 @@
 [![Visit Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-0D9488?style=for-the-badge&logo=netlify&logoColor=white)](https://ketaldobariya.netlify.app/)
 
 ---
-
-## 📊 GitHub Statistics
-
-
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Ketaldobariya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img width="48%" src="https://github-stats-extended.vercel.app/api?username=Ketaldobariya&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ketaldobariya&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ketaldobariya&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
