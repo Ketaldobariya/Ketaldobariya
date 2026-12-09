@@ -1,10 +1,12 @@
-<div align="center">
+ <div align="center">
 
-# Hi, I'm Ketal Dobariya 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:11998e,100:155799&height=150&section=header&text=Ketal%20Dobariya&fontSize=55&fontColor=ffffff&fontAlignY=50&animation=fadeIn" />
 
-### Full Stack Developer | React.js | Python | FastAPI
+<br/>
 
-I enjoy building web applications, learning backend development, and turning ideas into useful products.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=👋+Hello%2C+Welcome+to+My+Profile!;🌱+Continuous+Learner;🐍+Python+Developer;⚡+FastAPI+Backend+Developer;🚀+REST+API+Developer;💻+Full+Stack+Developer;🔥+Always+Learning+New+Things!" />
+
+<br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ketaldobariya)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ketal-dobariya-1520712b4/)
@@ -16,67 +18,113 @@ I enjoy building web applications, learning backend development, and turning ide
 
 ## 👨‍💻 About Me
 
-- 🌱 Currently learning and building with **React.js, JavaScript, Python, and FastAPI**.
-- 🔧 Interested in **REST APIs, authentication, databases, and full-stack development**.
-- 🚀 I like creating practical projects and improving my coding skills.
-- 📫 Reach me: **ketaldobariya08@gmail.com**
+- 🌱 I'm a **Continuous Learner** passionate about software development.
+- 🐍 Learning and building backend applications using **Python & FastAPI**.
+- ⚡ Interested in developing **REST APIs, Authentication & Backend Systems**.
+- 💻 Exploring Full Stack Development with **React.js and JavaScript**.
+- 🗄️ Working with databases like **PostgreSQL and MongoDB**.
+- 🚀 Always excited to learn new technologies and build real-world projects.
+
+---
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,javascript,html,css" />
+
+### ⚡ Backend Development
+
+<img src="https://skillicons.dev/icons?i=fastapi,postgresql,mongodb,postman" />
+
+### 🎨 Frontend Development
+
+<img src="https://skillicons.dev/icons?i=react,vite,sass" />
+
+### 🔧 Tools & Technologies
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
 
 </div>
 
-## 🚀 Featured Projects
-
-> Replace these examples with your actual public GitHub project links.
-
-### 1. User Authentication API
-- User registration and login
-- Password hashing and verification
-- OTP generation and verification
-- Soft delete and user management
-
-**Built with:** Python · FastAPI · SQLAlchemy · PostgreSQL
-
-
-### 2. Food Ordering Application
-- Food browsing and ordering workflow
-- User authentication
-- Admin-managed order and table-booking flow
-
-**Built with:** React · Python · FastAPI · MongoDB
-
-
-
-### 3. Portfolio Website
-- Responsive personal portfolio
-- Services and contact sections
-- Database-powered inquiry management
-
-**Built with:** React · Supabase
-
-[View Project](https://ketaldobariya.netlify.app/)
-
-
 ---
+
+## 🚀 Featured Projects
 
 <div align="center">
 
-### 🤝 Let's Connect
+### 🔐 User Authentication API
 
-I'm open to connecting with developers, collaborating on projects, and learning new technologies.
+</div>
 
-**Thanks for visiting my profile!** ⭐
+- User Registration & Login
+- Password Hashing & Verification
+- OTP Generation & Verification
+- Soft Delete User Functionality
+- User Management APIs
+
+**Tech:** Python · FastAPI · SQLAlchemy · PostgreSQL
+
+<div align="center">
+
+### 🍔 Food Ordering Application
+
+</div>
+
+- Food Browsing & Ordering
+- User Authentication
+- Admin Order Management
+- Table Booking System
+
+**Tech:** React.js · Python · FastAPI · MongoDB
+
+<div align="center">
+
+### 🌐 Personal Portfolio Website
+
+</div>
+
+- Responsive Portfolio Design
+- Professional Services Sections
+- Contact Inquiry Management
+- Supabase Database Integration
+
+**Tech:** React.js · Supabase
+
+[![Visit Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-0D9488?style=for-the-badge&logo=netlify&logoColor=white)](https://ketaldobariya.netlify.app/)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ketaldobariya&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ketaldobariya&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ketaldobariya&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+I'm always interested in learning, connecting with developers and building amazing projects together.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ketal-dobariya-1520712b4/)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail)](mailto:ketaldobariya08@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Ketaldobariya)
+
+<br/>
+
+### 💚 Thanks for Visiting My Profile!
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:11998e,100:155799&height=65&section=footer" />
 
 </div>
