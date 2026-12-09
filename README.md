@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=👋+Hello%2C+Welcome+to+My+Profile!;🌱+Continuous+Learner;🐍+Python+Developer;⚡+FastAPI+Backend+Developer;🚀+REST+API+Developer;💻+Full+Stack+Developer;🔥+Always+Learning+New+Things!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2000&pause=700&color=00D9FF&center=true&vCenter=true&width=700&lines=Continuous+Learner;Python+Developer;FastAPI+Backend+Developer;REST+API+Developer;Full+Stack+Developer;Always+Learning+New+Things" />
 
 <br/>
 
