@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About Me
 
-- 🌱 I'm a **Continuous Learner** passionate about software development.
+- 🌱 I'm a **Continuous Learner** passionate about Web development.
 - 🐍 Learning and building backend applications using **Python & FastAPI**.
 - ⚡ Interested in developing **REST APIs, Authentication & Backend Systems**.
 - 💻 Exploring Full Stack Development with **React.js and JavaScript**.
